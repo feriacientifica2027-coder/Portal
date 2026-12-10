@@ -1,0 +1,52 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Seguimiento | Feria Científica 2027</title>
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/formularios.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">Feria Científica 2027</a>
+      <nav class="main-nav">
+        <a href="index.html">Inicio</a>
+        <a href="consulta.html">Consulta</a>
+        <a href="contacto.html">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container form-page">
+    <section class="page-heading">
+      <span class="eyebrow">Consulta individual</span>
+      <h1>Seguimiento del proyecto</h1>
+      <p>Consulta la información pública del estado de tu inscripción.</p>
+    </section>
+
+    <section class="registration-card">
+      <form id="trackingForm">
+        <label for="trackingCode">Código del proyecto *</label>
+        <input id="trackingCode" name="trackingCode" required autocomplete="off">
+
+        <label for="trackingEmail">Correo del líder *</label>
+        <input id="trackingEmail" name="trackingEmail" type="email" required>
+
+        <button type="submit" class="button-primary" id="trackingButton">
+          Consultar estado
+        </button>
+      </form>
+
+      <div id="trackingMessage" class="form-message" role="status" aria-live="polite"></div>
+      <div id="trackingResult" class="review-box" hidden></div>
+    </section>
+  </main>
+
+  <script src="js/config.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/seguimiento.js"></script>
+</body>
+</html>
