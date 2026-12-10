@@ -1,0 +1,40 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recuperar acceso | Feria Científica 2027</title>
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/utilidades.css">
+</head>
+<body>
+    <main class="recuperacion-container">
+        <section class="recuperacion-card">
+            <h1>Recuperar acceso</h1>
+            <p>
+                Introduce el correo asociado a tu cuenta autorizada.
+                Si corresponde, recibirás instrucciones para recuperar
+                el acceso.
+            </p>
+
+            <form id="formRecuperacion">
+                <label for="correo">Correo electrónico</label>
+                <input id="correo" type="email" required
+                    autocomplete="email">
+
+                <button type="submit">Solicitar recuperación</button>
+            </form>
+
+            <p id="mensajeRecuperacion" role="status"></p>
+
+            <a href="acceso.html">Volver al inicio de sesión</a>
+        </section>
+    </main>
+
+    <script src="js/config.js"></script>
+    <script src="js/api-operaciones.js"></script>
+    <script src="js/api-extendida.js"></script>
+    <script src="js/recuperar.js"></script>
+</body>
+</html>
