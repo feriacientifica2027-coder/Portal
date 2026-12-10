@@ -1,0 +1,976 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#194D3B">
+
+    <title>Inscripción de proyectos | Feria Científica 2027</title>
+
+    <meta name="description" content="Formulario oficial de inscripción de proyectos para la Feria Científica 2027 del Instituto Benigno Jiménez Garay.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/global.css">
+</head>
+
+<body>
+
+    <!-- ENCABEZADO -->
+
+    <header class="site-header">
+        <div class="container header-content">
+
+            <a href="index.html" class="brand">
+                <span class="brand-mark">FC</span>
+
+                <span class="brand-text">
+                    <strong>Feria Científica</strong>
+                    <small>2027 · Instituto Benigno Jiménez Garay</small>
+                </span>
+            </a>
+
+            <nav class="main-nav">
+                <a href="index.html">Inicio</a>
+                <a href="convocatoria.html">Convocatoria</a>
+                <a href="index.html#areas">Áreas científicas</a>
+                <a href="index.html#contacto">Contacto</a>
+            </nav>
+
+            <a href="index.html" class="button button-outline">
+                Volver al inicio
+            </a>
+
+        </div>
+    </header>
+
+
+    <!-- ENCABEZADO DE PÁGINA -->
+
+    <main>
+
+        <section class="page-hero">
+            <div class="container">
+
+                <span class="eyebrow">Participación estudiantil · 2027</span>
+
+                <h1>Inscripción de proyectos</h1>
+
+                <p>
+                    Completa los datos de tu investigación siguiendo
+                    cada una de las etapas del formulario.
+                </p>
+
+            </div>
+        </section>
+
+
+        <!-- FORMULARIO -->
+
+        <section class="section">
+            <div class="container">
+
+                <div class="registration-layout">
+
+                    <!-- PANEL DE INFORMACIÓN -->
+
+                    <aside class="registration-sidebar">
+
+                        <div class="registration-info">
+
+                            <span class="eyebrow">Antes de comenzar</span>
+
+                            <h2>Prepara tu inscripción</h2>
+
+                            <p>
+                                Ten disponibles los datos del proyecto,
+                                la información de los participantes y
+                                la documentación solicitada.
+                            </p>
+
+                            <ul class="check-list">
+                                <li>Información completa del proyecto.</li>
+                                <li>Datos del estudiante líder.</li>
+                                <li>Información de los integrantes.</li>
+                                <li>Nombre del docente asesor.</li>
+                                <li>Documentación correspondiente.</li>
+                            </ul>
+
+                        </div>
+
+                        <div class="registration-notice">
+                            <strong>Importante</strong>
+
+                            <p>
+                                Revisa cuidadosamente los datos antes
+                                de confirmar la inscripción. La
+                                información registrada será utilizada
+                                para identificar y gestionar el proyecto.
+                            </p>
+                        </div>
+
+                    </aside>
+
+
+                    <!-- ÁREA DEL FORMULARIO -->
+
+                    <div class="registration-main">
+
+                        <div class="form-heading">
+
+                            <div>
+                                <span class="eyebrow">Formulario de inscripción</span>
+                                <h2>Registro de investigación</h2>
+                            </div>
+
+                            <span class="form-required">
+                                * Campos obligatorios
+                            </span>
+
+                        </div>
+
+
+                        <!-- PROGRESO -->
+
+                        <div class="form-progress">
+
+                            <div class="progress-top">
+                                <span id="step-counter">Paso 1 de 6</span>
+                                <span id="progress-percentage">17%</span>
+                            </div>
+
+                            <div class="progress-track">
+                                <div
+                                    class="progress-fill"
+                                    id="progress-fill"
+                                    style="width: 16.67%;">
+                                </div>
+                            </div>
+
+                        </div>
+
+
+                        <!-- INDICADORES DE PASOS -->
+
+                        <div class="step-indicators">
+
+                            <div class="step-indicator active" data-step-indicator="1">
+                                <span>1</span>
+                                <small>Área</small>
+                            </div>
+
+                            <div class="step-indicator" data-step-indicator="2">
+                                <span>2</span>
+                                <small>Proyecto</small>
+                            </div>
+
+                            <div class="step-indicator" data-step-indicator="3">
+                                <span>3</span>
+                                <small>Líder</small>
+                            </div>
+
+                            <div class="step-indicator" data-step-indicator="4">
+                                <span>4</span>
+                                <small>Equipo</small>
+                            </div>
+
+                            <div class="step-indicator" data-step-indicator="5">
+                                <span>5</span>
+                                <small>Asesor</small>
+                            </div>
+
+                            <div class="step-indicator" data-step-indicator="6">
+                                <span>6</span>
+                                <small>Finalizar</small>
+                            </div>
+
+                        </div>
+
+
+                        <!-- FORMULARIO PRINCIPAL -->
+
+                        <form id="registration-form" novalidate>
+
+
+                            <!-- PASO 1: ÁREA CIENTÍFICA -->
+
+                            <section class="form-step active" data-step="1">
+
+                                <div class="step-heading">
+                                    <span class="step-label">ETAPA 01</span>
+
+                                    <h3>Área científica</h3>
+
+                                    <p>
+                                        Selecciona el área científica
+                                        correspondiente a tu investigación.
+                                    </p>
+                                </div>
+
+                                <div class="form-group">
+
+                                    <label for="scientific-area">
+                                        Área científica
+                                        <span>*</span>
+                                    </label>
+
+                                    <select
+                                        id="scientific-area"
+                                        name="scientificArea"
+                                        required>
+
+                                        <option value="">
+                                            Selecciona un área científica
+                                        </option>
+
+                                    </select>
+
+                                    <small class="field-help">
+                                        Las áreas disponibles se cargarán
+                                        desde la configuración institucional.
+                                    </small>
+
+                                </div>
+
+                                <div class="form-group">
+
+                                    <label for="area-description">
+                                        Descripción del área
+                                    </label>
+
+                                    <textarea
+                                        id="area-description"
+                                        rows="3"
+                                        readonly
+                                        placeholder="La descripción aparecerá al seleccionar un área.">
+                                    </textarea>
+
+                                </div>
+
+                            </section>
+
+
+
+                            <!-- PASO 2: INFORMACIÓN DEL PROYECTO -->
+
+                            <section class="form-step" data-step="2">
+
+                                <div class="step-heading">
+                                    <span class="step-label">ETAPA 02</span>
+
+                                    <h3>Información del proyecto</h3>
+
+                                    <p>
+                                        Introduce los datos generales
+                                        de tu investigación científica.
+                                    </p>
+                                </div>
+
+
+                                <div class="form-group">
+
+                                    <label for="project-title">
+                                        Título del proyecto
+                                        <span>*</span>
+                                    </label>
+
+                                    <input
+                                        type="text"
+                                        id="project-title"
+                                        name="projectTitle"
+                                        maxlength="250"
+                                        placeholder="Escribe el título de tu investigación"
+                                        required>
+
+                                </div>
+
+
+                                <div class="form-group">
+
+                                    <label for="project-type">
+                                        Tipo de proyecto
+                                        <span>*</span>
+                                    </label>
+
+                                    <select
+                                        id="project-type"
+                                        name="projectType"
+                                        required>
+
+                                        <option value="">
+                                            Selecciona el tipo de proyecto
+                                        </option>
+
+                                    </select>
+
+                                </div>
+
+
+                                <div class="form-grid">
+
+                                    <div class="form-group">
+
+                                        <label for="school-shift">
+                                            Jornada
+                                            <span>*</span>
+                                        </label>
+
+                                        <select
+                                            id="school-shift"
+                                            name="shift"
+                                            required>
+
+                                            <option value="">
+                                                Selecciona
+                                            </option>
+
+                                            <option value="matutina">
+                                                Matutina
+                                            </option>
+
+                                            <option value="vespertina">
+                                                Vespertina
+                                            </option>
+
+                                        </select>
+
+                                    </div>
+
+
+                                    <div class="form-group">
+
+                                        <label for="laboratory">
+                                            Laboratorio
+                                        </label>
+
+                                        <select
+                                            id="laboratory"
+                                            name="laboratory">
+
+                                            <option value="">
+                                                Selecciona una opción
+                                            </option>
+
+                                        </select>
+
+                                    </div>
+
+                                </div>
+
+
+                                <div class="form-group">
+
+                                    <div class="label-row">
+                                        <label for="project-summary">
+                                            Resumen del proyecto
+                                            <span>*</span>
+                                        </label>
+
+                                        <small id="word-counter">
+                                            0 / 250 palabras
+                                        </small>
+                                    </div>
+
+                                    <textarea
+                                        id="project-summary"
+                                        name="summary"
+                                        rows="7"
+                                        placeholder="Describe brevemente el propósito, desarrollo y alcance de tu investigación."
+                                        required>
+                                    </textarea>
+
+                                    <small class="field-help">
+                                        Extensión máxima: 250 palabras.
+                                    </small>
+
+                                </div>
+
+                            </section>
+
+
+
+                            <!-- PASO 3: LÍDER -->
+
+                            <section class="form-step" data-step="3">
+
+                                <div class="step-heading">
+                                    <span class="step-label">ETAPA 03</span>
+
+                                    <h3>Estudiante líder</h3>
+
+                                    <p>
+                                        Registra los datos del estudiante
+                                        responsable del proyecto.
+                                    </p>
+                                </div>
+
+
+                                <div class="form-group">
+
+                                    <label for="leader-name">
+                                        Nombre completo
+                                        <span>*</span>
+                                    </label>
+
+                                    <input
+                                        type="text"
+                                        id="leader-name"
+                                        name="leaderName"
+                                        autocomplete="name"
+                                        placeholder="Nombre y apellidos"
+                                        required>
+
+                                </div>
+
+
+                                <div class="form-group">
+
+                                    <label for="leader-email">
+                                        Correo electrónico
+                                        <span>*</span>
+                                    </label>
+
+                                    <input
+                                        type="email"
+                                        id="leader-email"
+                                        name="leaderEmail"
+                                        autocomplete="email"
+                                        placeholder="correo@ejemplo.com"
+                                        required>
+
+                                </div>
+
+
+                                <div class="form-group">
+
+                                    <label for="leader-email-confirm">
+                                        Confirmar correo electrónico
+                                        <span>*</span>
+                                    </label>
+
+                                    <input
+                                        type="email"
+                                        id="leader-email-confirm"
+                                        name="leaderEmailConfirm"
+                                        placeholder="Escribe nuevamente tu correo"
+                                        required>
+
+                                    <small class="field-help">
+                                        Ambos correos deben coincidir.
+                                    </small>
+
+                                </div>
+
+
+                                <div class="form-grid">
+
+                                    <div class="form-group">
+
+                                        <label for="leader-grade">
+                                            Año académico
+                                            <span>*</span>
+                                        </label>
+
+                                        <select
+                                            id="leader-grade"
+                                            name="leaderGrade"
+                                            required>
+
+                                            <option value="">
+                                                Selecciona
+                                            </option>
+
+                                            <option value="4">
+                                                4.º año
+                                            </option>
+
+                                            <option value="5">
+                                                5.º año
+                                            </option>
+
+                                            <option value="6">
+                                                6.º año
+                                            </option>
+
+                                        </select>
+
+                                    </div>
+
+
+                                    <div class="form-group">
+
+                                        <label for="leader-classroom">
+                                            Grupo o salón
+                                            <span>*</span>
+                                        </label>
+
+                                        <input
+                                            type="text"
+                                            id="leader-classroom"
+                                            name="leaderClassroom"
+                                            placeholder="Ej. A, B, C"
+                                            required>
+
+                                    </div>
+
+                                </div>
+
+                            </section>
+
+
+
+                            <!-- PASO 4: INTEGRANTES -->
+
+                            <section class="form-step" data-step="4">
+
+                                <div class="step-heading">
+                                    <span class="step-label">ETAPA 04</span>
+
+                                    <h3>Integrantes del equipo</h3>
+
+                                    <p>
+                                        Registra a los estudiantes que
+                                        participan en el desarrollo
+                                        de la investigación.
+                                    </p>
+                                </div>
+
+
+                                <div class="members-header">
+
+                                    <div>
+                                        <h4>Equipo de investigación</h4>
+
+                                        <p>
+                                            El estudiante líder ya está
+                                            registrado en el paso anterior.
+                                        </p>
+                                    </div>
+
+                                    <button
+                                        type="button"
+                                        class="button button-outline"
+                                        id="add-member">
+
+                                        + Agregar integrante
+
+                                    </button>
+
+                                </div>
+
+
+                                <div id="members-container">
+
+                                    <div class="member-card" data-member="1">
+
+                                        <div class="member-card-header">
+
+                                            <strong>Integrante 1</strong>
+
+                                            <button
+                                                type="button"
+                                                class="remove-member"
+                                                disabled>
+                                                Eliminar
+                                            </button>
+
+                                        </div>
+
+
+                                        <div class="form-group">
+
+                                            <label>
+                                                Nombre completo
+                                                <span>*</span>
+                                            </label>
+
+                                            <input
+                                                type="text"
+                                                name="members[0][name]"
+                                                placeholder="Nombre y apellidos"
+                                                required>
+
+                                        </div>
+
+
+                                        <div class="form-grid">
+
+                                            <div class="form-group">
+
+                                                <label>
+                                                    Año académico
+                                                    <span>*</span>
+                                                </label>
+
+                                                <select
+                                                    name="members[0][grade]"
+                                                    required>
+
+                                                    <option value="">
+                                                        Selecciona
+                                                    </option>
+
+                                                    <option value="4">
+                                                        4.º año
+                                                    </option>
+
+                                                    <option value="5">
+                                                        5.º año
+                                                    </option>
+
+                                                    <option value="6">
+                                                        6.º año
+                                                    </option>
+
+                                                </select>
+
+                                            </div>
+
+
+                                            <div class="form-group">
+
+                                                <label>
+                                                    Grupo o salón
+                                                    <span>*</span>
+                                                </label>
+
+                                                <input
+                                                    type="text"
+                                                    name="members[0][classroom]"
+                                                    placeholder="Grupo"
+                                                    required>
+
+                                            </div>
+
+                                        </div>
+
+                                    </div>
+
+                                </div>
+
+
+                                <p class="field-help">
+                                    Si el proyecto no cuenta con otros
+                                    integrantes, podrás continuar sin
+                                    agregar estudiantes adicionales.
+                                </p>
+
+                            </section>
+
+
+
+                            <!-- PASO 5: ASESOR -->
+
+                            <section class="form-step" data-step="5">
+
+                                <div class="step-heading">
+                                    <span class="step-label">ETAPA 05</span>
+
+                                    <h3>Docente asesor</h3>
+
+                                    <p>
+                                        Identifica al docente que acompaña
+                                        y orienta el desarrollo del proyecto.
+                                    </p>
+                                </div>
+
+
+                                <div class="form-group">
+
+                                    <label for="advisor-name">
+                                        Nombre completo del asesor
+                                        <span>*</span>
+                                    </label>
+
+                                    <input
+                                        type="text"
+                                        id="advisor-name"
+                                        name="advisorName"
+                                        placeholder="Nombre y apellidos del docente"
+                                        required>
+
+                                </div>
+
+
+                                <div class="registration-notice">
+
+                                    <strong>Responsabilidad del asesor</strong>
+
+                                    <p>
+                                        La información del docente asesor
+                                        permitirá identificar al responsable
+                                        del acompañamiento académico del
+                                        proyecto durante el proceso de la feria.
+                                    </p>
+
+                                </div>
+
+                            </section>
+
+
+
+                            <!-- PASO 6: DOCUMENTACIÓN Y CONFIRMACIÓN -->
+
+                            <section class="form-step" data-step="6">
+
+                                <div class="step-heading">
+                                    <span class="step-label">ETAPA 06</span>
+
+                                    <h3>Documentación y confirmación</h3>
+
+                                    <p>
+                                        Revisa la información y completa
+                                        los requisitos finales.
+                                    </p>
+                                </div>
+
+
+                                <div class="form-group">
+
+                                    <label for="project-document">
+                                        Documentación del proyecto
+                                    </label>
+
+                                    <div class="file-upload">
+
+                                        <input
+                                            type="file"
+                                            id="project-document"
+                                            name="projectDocument"
+                                            accept=".pdf,.doc,.docx">
+
+                                        <div class="file-upload-content">
+
+                                            <span class="file-icon">↑</span>
+
+                                            <strong>
+                                                Seleccionar documento
+                                            </strong>
+
+                                            <small>
+                                                Adjunta la documentación
+                                                correspondiente.
+                                            </small>
+
+                                        </div>
+
+                                    </div>
+
+                                    <small
+                                        class="field-help"
+                                        id="file-name">
+                                        No se ha seleccionado ningún archivo.
+                                    </small>
+
+                                    <small class="field-help">
+                                        Los formatos y límites definitivos
+                                        deberán corresponder a los requisitos
+                                        oficiales de la convocatoria.
+                                    </small>
+
+                                </div>
+
+
+                                <div class="review-panel">
+
+                                    <div class="review-heading">
+
+                                        <div>
+                                            <span class="eyebrow">
+                                                VERIFICACIÓN
+                                            </span>
+
+                                            <h4>Revisión de la inscripción</h4>
+                                        </div>
+
+                                    </div>
+
+                                    <p>
+                                        Antes de enviar, comprueba que
+                                        los datos del proyecto, del líder,
+                                        del equipo y del asesor sean correctos.
+                                    </p>
+
+                                    <button
+                                        type="button"
+                                        class="button button-outline"
+                                        id="review-registration">
+
+                                        Revisar información
+
+                                    </button>
+
+                                </div>
+
+
+                                <div class="declaration-box">
+
+                                    <label class="checkbox-label">
+
+                                        <input
+                                            type="checkbox"
+                                            id="truth-declaration"
+                                            name="truthDeclaration"
+                                            required>
+
+                                        <span>
+                                            Declaro que la información
+                                            proporcionada es correcta y
+                                            corresponde a los participantes
+                                            y al proyecto registrado.
+                                            <strong>*</strong>
+                                        </span>
+
+                                    </label>
+
+
+                                    <label class="checkbox-label">
+
+                                        <input
+                                            type="checkbox"
+                                            id="terms-acceptance"
+                                            name="termsAcceptance"
+                                            required>
+
+                                        <span>
+                                            Confirmo que he leído y acepto
+                                            las condiciones de participación
+                                            establecidas en la convocatoria
+                                            de la Feria Científica 2027.
+                                            <strong>*</strong>
+                                        </span>
+
+                                    </label>
+
+                                </div>
+
+
+                                <div class="registration-notice">
+
+                                    <strong>Confirmación final</strong>
+
+                                    <p>
+                                        Una vez enviada correctamente
+                                        la inscripción, el sistema deberá
+                                        generar un código único de proyecto
+                                        y remitir una confirmación al correo
+                                        electrónico registrado.
+                                    </p>
+
+                                </div>
+
+                            </section>
+
+
+
+                            <!-- MENSAJES DE VALIDACIÓN -->
+
+                            <div
+                                id="form-message"
+                                class="form-message"
+                                role="alert"
+                                aria-live="polite">
+                            </div>
+
+
+
+                            <!-- NAVEGACIÓN DEL FORMULARIO -->
+
+                            <div class="form-navigation">
+
+                                <button
+                                    type="button"
+                                    class="button button-outline"
+                                    id="previous-step"
+                                    disabled>
+
+                                    ← Anterior
+
+                                </button>
+
+
+                                <button
+                                    type="button"
+                                    class="button button-primary"
+                                    id="next-step">
+
+                                    Continuar →
+
+                                </button>
+
+
+                                <button
+                                    type="submit"
+                                    class="button button-primary"
+                                    id="submit-registration"
+                                    hidden>
+
+                                    Enviar inscripción
+
+                                </button>
+
+                            </div>
+
+
+                        </form>
+
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+
+
+    <!-- PIE DE PÁGINA -->
+
+    <footer class="site-footer">
+
+        <div class="container footer-content">
+
+            <div>
+                <strong>Feria Científica 2027</strong>
+
+                <p>
+                    Instituto Benigno Jiménez Garay
+                </p>
+            </div>
+
+            <div class="footer-links">
+
+                <a href="index.html">Inicio</a>
+                <a href="convocatoria.html">Convocatoria</a>
+                <a href="index.html#contacto">Contacto</a>
+
+            </div>
+
+        </div>
+
+        <div class="container footer-bottom">
+
+            <p>
+                © 2027 Instituto Benigno Jiménez Garay.
+                Todos los derechos reservados.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+
+    <!-- SCRIPTS -->
+
+    <script src="js/config.js"></script>
+    <script src="js/api.js"></script>
+    <script src="js/app.js"></script>
+
+</body>
+</html>
