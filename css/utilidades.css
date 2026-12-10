@@ -1,0 +1,108 @@
+
+/* Componentes complementarios de la plataforma */
+
+.nota-institucional {
+    color: #68736C;
+    background: #EDE8DA;
+    border-left: 4px solid #C6AD83;
+    padding: 15px;
+    border-radius: 5px;
+    line-height: 1.6;
+}
+
+.historial-lista {
+    display: grid;
+    gap: 16px;
+}
+
+.historial-evento {
+    display: grid;
+    grid-template-columns: minmax(130px, 190px) 1fr;
+    gap: 20px;
+    padding: 18px;
+    border: 1px solid #DED8C9;
+    border-radius: 9px;
+    background: #FFFFFF;
+}
+
+.historial-fecha {
+    color: #68736C;
+    font-size: 0.9rem;
+}
+
+.historial-evento h3 {
+    color: #194D3B;
+    margin: 0 0 8px;
+}
+
+.historial-evento p {
+    margin: 0 0 8px;
+    line-height: 1.5;
+}
+
+.recuperacion-container {
+    min-height: 100vh;
+    display: grid;
+    place-items: center;
+    padding: 25px;
+}
+
+.recuperacion-card {
+    width: min(460px, 100%);
+    padding: 30px;
+    border: 1px solid #DED8C9;
+    border-radius: 12px;
+    background: #FFFFFF;
+}
+
+.recuperacion-card h1 {
+    color: #194D3B;
+    margin-top: 0;
+}
+
+.recuperacion-card label {
+    display: block;
+    margin: 20px 0 8px;
+    font-weight: 600;
+}
+
+.recuperacion-card input {
+    box-sizing: border-box;
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #DED8C9;
+    border-radius: 7px;
+    font: inherit;
+}
+
+.recuperacion-card button {
+    width: 100%;
+    margin: 18px 0;
+    padding: 13px;
+    border: 0;
+    border-radius: 7px;
+    background: #194D3B;
+    color: #FFFFFF;
+    font: inherit;
+    cursor: pointer;
+}
+
+.recuperacion-card button:disabled {
+    opacity: 0.6;
+    cursor: wait;
+}
+
+.recuperacion-card a {
+    color: #194D3B;
+}
+
+@media (max-width: 650px) {
+    .historial-evento {
+        grid-template-columns: 1fr;
+        gap: 8px;
+    }
+
+    .recuperacion-card {
+        padding: 22px;
+    }
+}
