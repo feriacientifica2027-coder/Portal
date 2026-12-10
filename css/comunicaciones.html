@@ -1,0 +1,80 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comunicaciones | Feria Científica 2027</title>
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/panel.css">
+    <link rel="stylesheet" href="css/admin-modulos.css">
+</head>
+<body>
+    <header class="panel-header">
+        <div>
+            <h1>Comunicaciones institucionales</h1>
+            <p>Feria Científica 2027</p>
+        </div>
+        <a href="panel-admin.html" class="btn-secundario">
+            Volver al panel
+        </a>
+    </header>
+
+    <main class="admin-container">
+        <section class="admin-card">
+            <h2>Enviar comunicación</h2>
+
+            <form id="formComunicacion">
+                <label for="destinatario">Correo destinatario</label>
+                <input type="email" id="destinatario" required>
+
+                <label for="asunto">Asunto</label>
+                <input type="text" id="asunto" maxlength="180" required>
+
+                <label for="tipo">Tipo de comunicación</label>
+                <select id="tipo" required>
+                    <option value="">Seleccionar</option>
+                    <option value="institucional">Institucional</option>
+                    <option value="correccion">Solicitud de corrección</option>
+                    <option value="aprobacion">Aprobación</option>
+                    <option value="rechazo">Notificación de rechazo</option>
+                </select>
+
+                <label for="mensaje">Contenido</label>
+                <textarea id="mensaje" rows="7" required></textarea>
+
+                <button type="submit">Enviar comunicación</button>
+            </form>
+
+            <p id="mensajeEstado" role="status"></p>
+        </section>
+
+        <section class="admin-card">
+            <h2>Historial de comunicaciones</h2>
+
+            <div class="tabla-responsive">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Destinatario</th>
+                            <th>Asunto</th>
+                            <th>Tipo</th>
+                            <th>Estado</th>
+                            <th>Fecha</th>
+                        </tr>
+                    </thead>
+                    <tbody id="tablaComunicaciones">
+                        <tr>
+                            <td colspan="5">Cargando historial...</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <script src="js/config.js"></script>
+    <script src="js/api-operaciones.js"></script>
+    <script src="js/comunicaciones.js"></script>
+</body>
+</html>
