@@ -1,0 +1,168 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#194D3B">
+  <meta name="description" content="Formulario de inscripción de proyectos para la Feria Científica 2027.">
+  <title>Inscripción | Feria Científica 2027</title>
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/formularios.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">Feria Científica 2027</a>
+      <nav class="main-nav">
+        <a href="index.html">Inicio</a>
+        <a href="convocatoria.html">Convocatoria</a>
+        <a href="proceso.html">Proceso</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container form-page">
+    <section class="page-heading">
+      <span class="eyebrow">Participación estudiantil</span>
+      <h1>Inscripción de proyectos</h1>
+      <p>Completa cada etapa para registrar tu proyecto científico.</p>
+    </section>
+
+    <section class="registration-card">
+      <div class="progress-header">
+        <span id="stepLabel">Etapa 1 de 6</span>
+        <span id="progressPercent">17 %</span>
+      </div>
+      <div class="progress-track">
+        <div id="progressBar" class="progress-value"></div>
+      </div>
+
+      <form id="registrationForm" novalidate>
+        <section class="form-step active" data-step="1">
+          <h2>Área científica</h2>
+          <p>Selecciona el área en la que se presenta el proyecto.</p>
+          <label for="scientificArea">Área científica *</label>
+          <select id="scientificArea" name="scientificArea" required>
+            <option value="">Selecciona un área</option>
+          </select>
+          <p class="field-help">Las áreas oficiales se cargarán desde la configuración institucional.</p>
+        </section>
+
+        <section class="form-step" data-step="2">
+          <h2>Información del proyecto</h2>
+          <label for="projectTitle">Título del proyecto *</label>
+          <input id="projectTitle" name="projectTitle" maxlength="200" required>
+
+          <label for="projectType">Tipo de proyecto *</label>
+          <select id="projectType" name="projectType" required>
+            <option value="">Selecciona</option>
+            <option value="Investigación">Investigación</option>
+            <option value="Desarrollo experimental">Desarrollo experimental</option>
+            <option value="Innovación">Innovación</option>
+          </select>
+
+          <label for="shift">Turno *</label>
+          <select id="shift" name="shift" required>
+            <option value="">Selecciona</option>
+            <option value="Matutino">Matutino</option>
+            <option value="Vespertino">Vespertino</option>
+          </select>
+
+          <label for="laboratory">Laboratorio o espacio de trabajo</label>
+          <input id="laboratory" name="laboratory" maxlength="150">
+
+          <label for="projectSummary">Resumen del proyecto *</label>
+          <textarea id="projectSummary" name="projectSummary" rows="6" required></textarea>
+          <div class="character-counter">
+            <span id="wordCount">0</span> / 250 palabras
+          </div>
+        </section>
+
+        <section class="form-step" data-step="3">
+          <h2>Datos del líder</h2>
+          <label for="leaderName">Nombre completo *</label>
+          <input id="leaderName" name="leaderName" autocomplete="name" required>
+
+          <label for="leaderEmail">Correo electrónico *</label>
+          <input id="leaderEmail" name="leaderEmail" type="email" autocomplete="email" required>
+
+          <label for="leaderEmailConfirm">Confirmar correo electrónico *</label>
+          <input id="leaderEmailConfirm" name="leaderEmailConfirm" type="email" required>
+
+          <label for="leaderGrade">Grado *</label>
+          <input id="leaderGrade" name="leaderGrade" required>
+
+          <label for="leaderClassroom">Grupo o salón *</label>
+          <input id="leaderClassroom" name="leaderClassroom" required>
+        </section>
+
+        <section class="form-step" data-step="4">
+          <h2>Integrantes del equipo</h2>
+          <p>Agrega los estudiantes que participan junto al líder.</p>
+          <div id="membersContainer"></div>
+          <button type="button" class="button-secondary" id="addMemberButton">
+            Añadir integrante
+          </button>
+        </section>
+
+        <section class="form-step" data-step="5">
+          <h2>Asesor del proyecto</h2>
+          <label for="advisorName">Nombre completo del asesor *</label>
+          <input id="advisorName" name="advisorName" required>
+          <p class="field-help">Verifica que el nombre esté escrito correctamente.</p>
+        </section>
+
+        <section class="form-step" data-step="6">
+          <h2>Documentación y confirmación</h2>
+          <label for="projectDocuments">Documentos del proyecto</label>
+          <input id="projectDocuments" name="projectDocuments" type="file" multiple
+                 accept=".pdf,.doc,.docx,.ppt,.pptx">
+          <p class="field-help">Los formatos y límites definitivos serán establecidos por la organización.</p>
+
+          <div class="review-box">
+            <h3>Declaración de responsabilidad</h3>
+            <label class="checkbox-line">
+              <input type="checkbox" id="truthDeclaration" required>
+              Declaro que la información suministrada es correcta.
+            </label>
+            <label class="checkbox-line">
+              <input type="checkbox" id="rulesAcceptance" required>
+              Confirmo que he leído las condiciones de participación.
+            </label>
+          </div>
+
+          <div id="registrationReview" class="review-box">
+            Revisa los datos antes de enviar la inscripción.
+          </div>
+        </section>
+
+        <div id="formMessage" class="form-message" role="status" aria-live="polite"></div>
+
+        <div class="form-navigation">
+          <button type="button" id="previousButton" class="button-secondary" disabled>
+            Anterior
+          </button>
+          <button type="button" id="nextButton" class="button-primary">
+            Continuar
+          </button>
+          <button type="submit" id="submitButton" class="button-primary" hidden>
+            Enviar inscripción
+          </button>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Instituto Benigno Jiménez Garay · Feria Científica 2027</p>
+    </div>
+  </footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/inscripcion.js"></script>
+</body>
+</html>
+
