@@ -1,0 +1,168 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#194D3B">
+    <title>Control de asistencia | Feria Científica 2027</title>
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/panel.css">
+</head>
+<body>
+
+<header class="site-header">
+    <div class="container header-content">
+        <a href="index.html" class="brand">
+            <span class="brand-mark">FC</span>
+            <span class="brand-text">
+                <strong>Feria Científica</strong>
+                <small>Control de asistencia · 2027</small>
+            </span>
+        </a>
+
+        <a href="panel-admin.html" class="button button-outline">
+            Volver al panel
+        </a>
+    </div>
+</header>
+
+<main class="section">
+    <div class="container attendance-container">
+
+        <div class="section-heading">
+            <span class="eyebrow">Acceso autorizado</span>
+            <h1>Registro de asistencia</h1>
+            <p>
+                Escanea el código QR de identificación del estudiante
+                para validar sus datos y registrar su asistencia.
+            </p>
+        </div>
+
+        <div class="notice-warning">
+            Este módulo debe utilizarse únicamente por personal
+            autorizado. La lectura del QR no implica guardar una
+            fotografía de la cédula ni conservar datos innecesarios.
+        </div>
+
+        <section class="admin-section">
+            <h2>Escáner QR</h2>
+
+            <div class="scanner-frame">
+                <video
+                    id="qr-video"
+                    autoplay
+                    muted
+                    playsinline>
+                </video>
+
+                <div id="scanner-placeholder">
+                    La cámara aparecerá aquí al iniciar el escáner.
+                </div>
+            </div>
+
+            <div class="scanner-actions">
+                <button
+                    type="button"
+                    id="start-scanner"
+                    class="button button-primary">
+                    Activar cámara
+                </button>
+
+                <button
+                    type="button"
+                    id="stop-scanner"
+                    class="button button-outline"
+                    disabled>
+                    Detener cámara
+                </button>
+            </div>
+
+            <p class="field-help">
+                Se requiere permiso de cámara y una conexión segura HTTPS.
+                La compatibilidad depende del navegador y dispositivo.
+            </p>
+        </section>
+
+        <section class="admin-section">
+            <h2>Identificación manual</h2>
+
+            <p class="muted">
+                Si no es posible escanear el código, utiliza el
+                procedimiento alternativo autorizado.
+            </p>
+
+            <form id="manual-attendance-form">
+                <div class="form-group">
+                    <label for="manual-identity">
+                        Código de identificación
+                    </label>
+
+                    <input
+                        type="text"
+                        id="manual-identity"
+                        autocomplete="off"
+                        placeholder="Introduce el dato autorizado"
+                        required>
+                </div>
+
+                <button
+                    type="submit"
+                    class="button button-outline">
+                    Validar identificación
+                </button>
+            </form>
+        </section>
+
+        <section class="admin-section">
+            <h2>Resultado de validación</h2>
+
+            <div
+                id="attendance-result"
+                class="empty-state"
+                aria-live="polite">
+                Esperando identificación del estudiante.
+            </div>
+        </section>
+
+        <section class="admin-section">
+            <h2>Registro de asistencia</h2>
+
+            <p class="muted">
+                La asistencia se registrará únicamente después
+                de la validación del servidor.
+            </p>
+
+            <div id="attendance-confirmation" hidden>
+                <p id="attendance-student"></p>
+                <p id="attendance-project"></p>
+
+                <button
+                    type="button"
+                    id="confirm-attendance"
+                    class="button button-primary">
+                    Confirmar asistencia
+                </button>
+            </div>
+        </section>
+
+    </div>
+</main>
+
+<footer class="site-footer">
+    <div class="container footer-content">
+        <div>
+            <strong>Feria Científica 2027</strong>
+            <p>Instituto Benigno Jiménez Garay</p>
+        </div>
+    </div>
+    <div class="container footer-bottom">
+        <p>© 2027 Instituto Benigno Jiménez Garay.</p>
+    </div>
+</footer>
+
+<script src="js/config.js"></script>
+<script src="js/api.js"></script>
+<script src="js/asistencia.js"></script>
+</body>
+</html>
