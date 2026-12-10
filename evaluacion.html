@@ -1,0 +1,72 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Evaluación científica | Feria Científica 2027</title>
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/panel.css">
+    <link rel="stylesheet" href="css/evaluacion.css">
+</head>
+<body>
+    <header class="panel-header">
+        <div>
+            <h1>Evaluación científica</h1>
+            <p>Feria Científica 2027</p>
+        </div>
+        <a href="panel-evaluador.html" class="btn-secundario">
+            Volver al panel
+        </a>
+    </header>
+
+    <main class="evaluacion-container">
+        <section class="evaluacion-card">
+            <h2>Identificación del proyecto</h2>
+
+            <label for="codigoProyecto">Código del proyecto</label>
+            <div class="busqueda-proyecto">
+                <input id="codigoProyecto" placeholder="Ej. FC27-0001">
+                <button id="buscarProyecto" type="button">
+                    Buscar
+                </button>
+            </div>
+
+            <div id="informacionProyecto" aria-live="polite">
+                Introduce el código para consultar el proyecto asignado.
+            </div>
+        </section>
+
+        <section class="evaluacion-card">
+            <h2>Rúbrica de evaluación</h2>
+
+            <form id="formEvaluacion">
+                <div id="criteriosEvaluacion">
+                    <p>Selecciona primero un proyecto.</p>
+                </div>
+
+                <label for="observaciones">Observaciones generales</label>
+                <textarea id="observaciones" rows="5"
+                    placeholder="Escribe tus observaciones..."></textarea>
+
+                <label for="recomendacion">Recomendación</label>
+                <select id="recomendacion">
+                    <option value="">Seleccionar</option>
+                    <option value="sin_observaciones">Sin observaciones</option>
+                    <option value="correcciones">Requiere correcciones</option>
+                </select>
+
+                <button type="submit" id="guardarEvaluacion" disabled>
+                    Guardar evaluación
+                </button>
+            </form>
+
+            <p id="mensajeEvaluacion" role="status"></p>
+        </section>
+    </main>
+
+    <script src="js/config.js"></script>
+    <script src="js/api-operaciones.js"></script>
+    <script src="js/evaluacion.js"></script>
+</body>
+</html>
