@@ -1,0 +1,182 @@
+
+/* =========================================================
+   FERIA CIENTÍFICA 2027
+   Estilos del panel y asistencia
+   ========================================================= */
+
+.dashboard-main {
+    background: var(--background);
+}
+
+.dashboard-sidebar {
+    position: sticky;
+    top: 78px;
+    height: calc(100vh - 78px);
+    overflow-y: auto;
+}
+
+.dashboard-sidebar h3 {
+    font-size: 1.1rem;
+}
+
+.dashboard-nav a {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    transition: background .2s ease;
+}
+
+.dashboard-nav a:hover {
+    background: rgba(255, 255, 255, .1);
+}
+
+.admin-section {
+    scroll-margin-top: 100px;
+}
+
+.admin-section > p:last-child {
+    margin-bottom: 0;
+}
+
+.admin-section .table-wrapper {
+    margin-top: 12px;
+}
+
+.stat-card {
+    min-height: 105px;
+}
+
+.stat-card strong {
+    overflow-wrap: anywhere;
+}
+
+.attendance-container {
+    max-width: 900px;
+}
+
+.attendance-container .section-heading {
+    margin-bottom: 25px;
+}
+
+.attendance-container .admin-section {
+    margin-top: 22px;
+}
+
+.scanner-frame {
+    position: relative;
+    display: grid;
+    overflow: hidden;
+    min-height: 300px;
+    place-items: center;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    background: #17231C;
+    color: var(--white);
+}
+
+.scanner-frame video {
+    display: block;
+    width: 100%;
+    max-height: 480px;
+    object-fit: cover;
+}
+
+#scanner-placeholder {
+    position: absolute;
+    padding: 20px;
+    color: rgba(255, 255, 255, .75);
+    text-align: center;
+}
+
+.scanner-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 18px 0 12px;
+}
+
+.attendance-result {
+    padding: 18px;
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    background: var(--surface);
+    color: var(--muted);
+}
+
+.attendance-result.success {
+    border-color: #B9D9C2;
+    background: #E8F2EA;
+    color: #28734C;
+}
+
+.attendance-result.error {
+    border-color: #E7C3BF;
+    background: #F9E9E6;
+    color: #A53D35;
+}
+
+.attendance-result.info {
+    border-color: var(--border);
+    background: var(--surface);
+    color: var(--text);
+}
+
+#attendance-confirmation {
+    padding: 18px;
+    margin-top: 15px;
+    border: 1px solid #B9D9C2;
+    border-radius: 9px;
+    background: #E8F2EA;
+}
+
+#attendance-confirmation p {
+    margin-bottom: 8px;
+}
+
+#attendance-confirmation button {
+    margin-top: 10px;
+}
+
+#manual-attendance-form {
+    max-width: 550px;
+}
+
+#manual-attendance-form button {
+    margin-top: 5px;
+}
+
+#admin-project-search,
+#evaluator-search {
+    min-width: 220px;
+}
+
+.data-table td {
+    vertical-align: middle;
+}
+
+.data-table tbody tr:hover {
+    background: #FAF9F5;
+}
+
+@media (max-width: 700px) {
+    .dashboard-sidebar {
+        position: static;
+        height: auto;
+    }
+
+    .scanner-frame {
+        min-height: 230px;
+    }
+
+    .scanner-actions {
+        flex-direction: column;
+    }
+
+    .scanner-actions .button {
+        width: 100%;
+    }
+
+    .attendance-container .admin-section {
+        padding: 18px;
+    }
+}
