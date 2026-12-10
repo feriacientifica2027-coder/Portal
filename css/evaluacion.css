@@ -1,0 +1,87 @@
+
+.evaluacion-container {
+    width: min(1100px, 94%);
+    margin: 35px auto;
+    display: grid;
+    gap: 25px;
+}
+
+.evaluacion-card {
+    background: #FFFFFF;
+    border: 1px solid #DED8C9;
+    border-radius: 12px;
+    padding: 25px;
+}
+
+.evaluacion-card h2 {
+    color: #194D3B;
+    margin-top: 0;
+}
+
+.evaluacion-card label {
+    display: block;
+    margin: 16px 0 7px;
+    font-weight: 600;
+}
+
+.evaluacion-card input,
+.evaluacion-card textarea,
+.evaluacion-card select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #DED8C9;
+    border-radius: 7px;
+    font: inherit;
+}
+
+.busqueda-proyecto {
+    display: flex;
+    gap: 10px;
+}
+
+.busqueda-proyecto button,
+.evaluacion-card button[type="submit"] {
+    background: #194D3B;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 7px;
+    padding: 12px 20px;
+    cursor: pointer;
+}
+
+.evaluacion-card button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.criterio-item {
+    border: 1px solid #DED8C9;
+    border-radius: 8px;
+    padding: 18px;
+    margin: 18px 0;
+}
+
+.criterio-item h3 {
+    color: #194D3B;
+    margin-top: 0;
+}
+
+#informacionProyecto {
+    margin-top: 20px;
+    line-height: 1.6;
+}
+
+#mensajeEvaluacion {
+    margin-top: 15px;
+    font-weight: 600;
+}
+
+@media (max-width: 600px) {
+    .busqueda-proyecto {
+        flex-direction: column;
+    }
+
+    .evaluacion-card {
+        padding: 17px;
+    }
+}
