@@ -1,0 +1,77 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Auditoría | Feria Científica 2027</title>
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/panel.css">
+    <link rel="stylesheet" href="css/admin-modulos.css">
+</head>
+<body>
+    <header class="panel-header">
+        <div>
+            <h1>Registro de auditoría</h1>
+            <p>Feria Científica 2027</p>
+        </div>
+        <a href="panel-admin.html" class="btn-secundario">
+            Volver al panel
+        </a>
+    </header>
+
+    <main class="admin-container">
+        <section class="admin-card">
+            <h2>Filtros de consulta</h2>
+
+            <form id="formFiltros">
+                <label for="tipoAccion">Tipo de acción</label>
+                <select id="tipoAccion">
+                    <option value="">Todas las acciones</option>
+                    <option value="registro">Registro</option>
+                    <option value="actualizacion">Actualización</option>
+                    <option value="evaluacion">Evaluación</option>
+                    <option value="asistencia">Asistencia</option>
+                    <option value="comunicacion">Comunicación</option>
+                    <option value="acceso">Acceso</option>
+                </select>
+
+                <label for="fechaDesde">Desde</label>
+                <input type="date" id="fechaDesde">
+
+                <label for="fechaHasta">Hasta</label>
+                <input type="date" id="fechaHasta">
+
+                <button type="submit">Consultar</button>
+            </form>
+        </section>
+
+        <section class="admin-card">
+            <h2>Actividad registrada</h2>
+
+            <div class="tabla-responsive">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Fecha</th>
+                            <th>Usuario</th>
+                            <th>Acción</th>
+                            <th>Descripción</th>
+                            <th>Referencia</th>
+                        </tr>
+                    </thead>
+                    <tbody id="tablaAuditoria">
+                        <tr>
+                            <td colspan="5">Cargando registros...</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <script src="js/config.js"></script>
+    <script src="js/api-operaciones.js"></script>
+    <script src="js/auditoria.js"></script>
+</body>
+</html>
