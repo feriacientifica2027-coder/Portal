@@ -1,0 +1,72 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Usuarios internos | Feria Científica 2027</title>
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/panel.css">
+  <link rel="stylesheet" href="css/admin-modulos.css">
+</head>
+<body>
+  <main class="admin-page">
+    <header class="module-header">
+      <div>
+        <span class="eyebrow">Administración</span>
+        <h1>Usuarios internos</h1>
+        <p>Gestiona las cuentas de administración y evaluación.</p>
+      </div>
+      <a href="panel-admin.html" class="button-secondary">Volver al panel</a>
+    </header>
+
+    <section class="module-card">
+      <h2>Crear o actualizar usuario</h2>
+      <form id="userForm" class="module-form">
+        <input type="hidden" id="userId">
+        <label for="userName">Nombre completo</label>
+        <input id="userName" required maxlength="150">
+        <label for="userEmail">Correo electrónico</label>
+        <input id="userEmail" type="email" required>
+        <label for="userRole">Rol</label>
+        <select id="userRole" required>
+          <option value="evaluador">Evaluador</option>
+          <option value="administrador">Administrador</option>
+        </select>
+        <label for="userActive">Estado</label>
+        <select id="userActive">
+          <option value="true">Activo</option>
+          <option value="false">Inactivo</option>
+        </select>
+        <button class="button-primary" type="submit">Guardar usuario</button>
+      </form>
+    </section>
+
+    <div id="usersMessage" class="form-message" role="status"></div>
+
+    <section class="module-card">
+      <h2>Usuarios registrados</h2>
+      <div class="table-responsive">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>Nombre</th>
+              <th>Correo</th>
+              <th>Rol</th>
+              <th>Estado</th>
+              <th>Acción</th>
+            </tr>
+          </thead>
+          <tbody id="usersTable">
+            <tr><td colspan="5">Cargando...</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/config.js"></script>
+  <script src="js/api-admin.js"></script>
+  <script src="js/admin-usuarios.js"></script>
+</body>
+</html>
