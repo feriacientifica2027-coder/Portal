@@ -1,0 +1,73 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Configuración | Feria Científica 2027</title>
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/panel.css">
+    <link rel="stylesheet" href="css/admin-modulos.css">
+</head>
+<body>
+    <header class="panel-header">
+        <div>
+            <h1>Configuración institucional</h1>
+            <p>Feria Científica 2027</p>
+        </div>
+        <a href="panel-admin.html" class="btn-secundario">
+            Volver al panel
+        </a>
+    </header>
+
+    <main class="admin-container">
+        <section class="admin-card">
+            <h2>Datos de la edición</h2>
+
+            <form id="formConfiguracion">
+                <label for="nombre">Nombre de la feria</label>
+                <input id="nombre" name="nombre" required>
+
+                <label for="institucion">Institución educativa</label>
+                <input id="institucion" name="institucion" required>
+
+                <label for="edicion">Identificador de edición</label>
+                <input id="edicion" name="edicion" required>
+
+                <label for="correo">Correo institucional de contacto</label>
+                <input id="correo" name="correo" type="email">
+
+                <label for="estado">Estado de la edición</label>
+                <select id="estado" name="estado">
+                    <option value="preparacion">En preparación</option>
+                    <option value="convocatoria">Convocatoria abierta</option>
+                    <option value="inscripcion">Inscripciones abiertas</option>
+                    <option value="evaluacion">En evaluación</option>
+                    <option value="finalizada">Finalizada</option>
+                </select>
+
+                <button type="submit">Guardar configuración</button>
+            </form>
+
+            <p id="mensajeConfiguracion" role="status"></p>
+        </section>
+
+        <section class="admin-card">
+            <h2>Consideraciones</h2>
+            <p>
+                Las fechas oficiales, áreas científicas, criterios de
+                evaluación y demás disposiciones deben corresponder a
+                los documentos aprobados por la institución.
+            </p>
+            <p>
+                Esta pantalla no sustituye la aprobación institucional
+                de cambios en la convocatoria.
+            </p>
+        </section>
+    </main>
+
+    <script src="js/config.js"></script>
+    <script src="js/api-operaciones.js"></script>
+    <script src="js/configuracion.js"></script>
+</body>
+</html>
