@@ -1,0 +1,55 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Estudiantes | Feria Científica 2027</title>
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/panel.css">
+  <link rel="stylesheet" href="css/admin-modulos.css">
+</head>
+<body>
+  <main class="admin-page">
+    <header class="module-header">
+      <div>
+        <span class="eyebrow">Administración</span>
+        <h1>Estudiantes</h1>
+        <p>Consulta los participantes registrados.</p>
+      </div>
+      <a href="panel-admin.html" class="button-secondary">Volver al panel</a>
+    </header>
+
+    <section class="module-toolbar">
+      <input id="studentSearch" type="search" placeholder="Nombre o correo">
+      <input id="studentGrade" type="search" placeholder="Grado o grupo">
+      <button id="searchStudents" class="button-primary">Buscar</button>
+    </section>
+
+    <div id="studentsMessage" class="form-message" role="status"></div>
+
+    <section class="module-card">
+      <div class="table-responsive">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>Nombre</th>
+              <th>Correo</th>
+              <th>Grado</th>
+              <th>Grupo</th>
+              <th>Proyectos</th>
+            </tr>
+          </thead>
+          <tbody id="studentsTable">
+            <tr><td colspan="5">Cargando...</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/config.js"></script>
+  <script src="js/api-admin.js"></script>
+  <script src="js/admin-estudiantes.js"></script>
+</body>
+</html>
