@@ -1,0 +1,64 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Historial de proyectos | Feria Científica 2027</title>
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/panel.css">
+    <link rel="stylesheet" href="css/admin-modulos.css">
+    <link rel="stylesheet" href="css/utilidades.css">
+</head>
+<body>
+    <header class="panel-header">
+        <div>
+            <h1>Historial de proyectos</h1>
+            <p>Feria Científica 2027</p>
+        </div>
+        <a href="panel-admin.html" class="btn-secundario">
+            Volver al panel
+        </a>
+    </header>
+
+    <main class="admin-container">
+        <section class="admin-card">
+            <h2>Buscar actividad de un proyecto</h2>
+
+            <form id="formHistorial">
+                <label for="codigoProyecto">Código del proyecto</label>
+                <input id="codigoProyecto" required
+                    placeholder="Código del proyecto">
+
+                <label for="tipoEvento">Tipo de actividad</label>
+                <select id="tipoEvento">
+                    <option value="">Todos los eventos</option>
+                    <option value="registro">Registro</option>
+                    <option value="revision">Revisión</option>
+                    <option value="correccion">Corrección</option>
+                    <option value="evaluacion">Evaluación</option>
+                    <option value="estado">Cambio de estado</option>
+                    <option value="asistencia">Asistencia</option>
+                </select>
+
+                <button type="submit">Consultar historial</button>
+            </form>
+
+            <p id="mensajeHistorial" role="status"></p>
+        </section>
+
+        <section class="admin-card">
+            <h2>Registro cronológico</h2>
+
+            <div id="listaHistorial" class="historial-lista">
+                Introduce un código para consultar los eventos.
+            </div>
+        </section>
+    </main>
+
+    <script src="js/config.js"></script>
+    <script src="js/api-operaciones.js"></script>
+    <script src="js/api-extendida.js"></script>
+    <script src="js/historial.js"></script>
+</body>
+</html>
