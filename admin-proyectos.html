@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gestión de proyectos | Feria Científica 2027</title>
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/panel.css">
+  <link rel="stylesheet" href="css/admin-modulos.css">
+</head>
+<body>
+  <main class="admin-page">
+    <header class="module-header">
+      <div>
+        <span class="eyebrow">Administración</span>
+        <h1>Gestión de proyectos</h1>
+        <p>Consulta y administra los proyectos registrados.</p>
+      </div>
+      <a href="panel-admin.html" class="button-secondary">Volver al panel</a>
+    </header>
+
+    <section class="module-toolbar">
+      <input id="projectSearch" type="search" placeholder="Buscar por código o título">
+      <select id="projectStatus">
+        <option value="">Todos los estados</option>
+        <option value="Recibido">Recibido</option>
+        <option value="En revisión">En revisión</option>
+        <option value="Corrección solicitada">Corrección solicitada</option>
+        <option value="Aprobado">Aprobado</option>
+        <option value="Rechazado">Rechazado</option>
+      </select>
+      <button id="searchProjects" class="button-primary">Buscar</button>
+    </section>
+
+    <div id="projectsMessage" class="form-message" role="status"></div>
+
+    <section class="module-card">
+      <div class="table-responsive">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>Código</th>
+              <th>Proyecto</th>
+              <th>Área</th>
+              <th>Líder</th>
+              <th>Estado</th>
+              <th>Acción</th>
+            </tr>
+          </thead>
+          <tbody id="projectsTable">
+            <tr><td colspan="6">Cargando proyectos...</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <dialog id="projectDialog" class="admin-dialog">
+      <form id="projectEditForm">
+        <h2>Actualizar proyecto</h2>
+        <input type="hidden" id="editProjectId">
+        <label for="editProjectTitle">Título</label>
+        <input id="editProjectTitle" maxlength="200" required>
+        <label for="editProjectStatus">Estado</label>
+        <select id="editProjectStatus" required>
+          <option value="Recibido">Recibido</option>
+          <option value="En revisión">En revisión</option>
+          <option value="Corrección solicitada">Corrección solicitada</option>
+          <option value="Aprobado">Aprobado</option>
+          <option value="Rechazado">Rechazado</option>
+        </select>
+        <div class="dialog-actions">
+          <button type="button" id="closeProjectDialog" class="button-secondary">Cancelar</button>
+          <button type="submit" class="button-primary">Guardar cambios</button>
+        </div>
+      </form>
+    </dialog>
+  </main>
+
+  <script src="js/config.js"></script>
+  <script src="js/api-admin.js"></script>
+  <script src="js/admin-proyectos.js"></script>
+</body>
+</html>
