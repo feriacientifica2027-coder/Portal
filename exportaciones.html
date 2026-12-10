@@ -1,0 +1,73 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exportaciones | Feria Científica 2027</title>
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/panel.css">
+    <link rel="stylesheet" href="css/admin-modulos.css">
+    <link rel="stylesheet" href="css/utilidades.css">
+</head>
+<body>
+    <header class="panel-header">
+        <div>
+            <h1>Exportación de información</h1>
+            <p>Feria Científica 2027</p>
+        </div>
+        <a href="panel-admin.html" class="btn-secundario">
+            Volver al panel
+        </a>
+    </header>
+
+    <main class="admin-container">
+        <section class="admin-card">
+            <h2>Seleccionar información</h2>
+
+            <form id="formExportacion">
+                <label for="tipoDatos">Tipo de información</label>
+                <select id="tipoDatos" required>
+                    <option value="proyectos">Proyectos</option>
+                    <option value="inscripciones">Inscripciones</option>
+                    <option value="evaluaciones">Evaluaciones</option>
+                    <option value="asistencia">Asistencia</option>
+                </select>
+
+                <label for="formato">Formato</label>
+                <select id="formato" required>
+                    <option value="csv">CSV</option>
+                </select>
+
+                <label for="estadoProyecto">Estado del proyecto</label>
+                <select id="estadoProyecto">
+                    <option value="">Todos los estados</option>
+                    <option value="recibido">Recibido</option>
+                    <option value="revision">En revisión</option>
+                    <option value="correccion">Corrección solicitada</option>
+                    <option value="aprobado">Aprobado</option>
+                    <option value="rechazado">Rechazado</option>
+                </select>
+
+                <button type="submit">Generar archivo CSV</button>
+            </form>
+
+            <p id="mensajeExportacion" role="status"></p>
+        </section>
+
+        <section class="admin-card">
+            <h2>Protección de datos</h2>
+            <p>
+                Exporta únicamente la información necesaria para el trabajo
+                institucional. Los datos personales y las evaluaciones deben
+                permanecer bajo acceso autorizado.
+            </p>
+        </section>
+    </main>
+
+    <script src="js/config.js"></script>
+    <script src="js/api-operaciones.js"></script>
+    <script src="js/api-extendida.js"></script>
+    <script src="js/exportaciones.js"></script>
+</body>
+</html>
